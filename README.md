@@ -1,5 +1,9 @@
 # Ex05 Image Carousel
+<<<<<<< HEAD
 ## Date:07/12/2026
+=======
+## Date:
+>>>>>>> 35b9921081c39863324b477f8259e52210d343d0
 
 ## AIM
 To create a Image Carousel using React 
@@ -39,6 +43,7 @@ Use setInterval to call the nextImage() function at regular intervals.
 Clean up the interval when the component unmounts using clearInterval to prevent memory leaks.
 
 ## PROGRAM
+<<<<<<< HEAD
 Carousel.js
 ```
 
@@ -235,6 +240,11 @@ root.render(
 ![alt text](image-1.png)
 ![alt text](image-2.png)
 ![alt text](image-3.png)
+=======
+
+
+
+
 
 ## RESULT
 The program for creating Image Carousel using React is executed successfully.
